@@ -1,4 +1,4 @@
-#     Technical Design Manual: Pera Swarm Modular Robots
+#     Technical Design Manual: Beehive Monitoring System
 
 
 ## Document Information
