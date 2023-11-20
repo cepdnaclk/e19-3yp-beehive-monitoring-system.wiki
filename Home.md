@@ -9,5 +9,5 @@
 ## Table of Contents
 
 01. [Introduction](./01.0-Introduction)
-02. [System Architecture](./02.0-System-Architecture)
+02. [Solution Architecture](./02.0-Solution-Architecture)
 
